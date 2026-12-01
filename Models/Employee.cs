@@ -1,0 +1,20 @@
+﻿using System.ComponentModel.DataAnnotations;
+using System.Globalization;
+
+namespace EmployeeManagerApp.Models
+{
+    public class Employee
+    {
+        public int Id { get; set; }
+
+        [Required]
+        [Display(Name = "Full Name")]
+        public string Fullname { get; set; }
+
+        [Required]
+        public string Department { get; set; }
+
+        [Range(1, 1000000)]
+        public decimal Salary { get; set; }
+    }
+}
